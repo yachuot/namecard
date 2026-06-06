@@ -18,12 +18,13 @@
     --line-green:#06C755;
   }
   *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
-  html,body{height:100%}
+  html,body{min-height:100%}
   body{
     font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,-apple-system,sans-serif;
     background:var(--bg);
     color:var(--ink);
-    display:flex;justify-content:center;
+    min-height:100vh;
+    display:flex;justify-content:center;align-items:flex-start;
     padding:24px 14px;
     line-height:1.6;
   }
