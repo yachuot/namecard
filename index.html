@@ -171,7 +171,7 @@
       </a>
       <div class="cta">
         <a class="btn btn-call" href="https://lin.ee/w2DLxXG" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 5.69 2 10.23c0 4.07 3.55 7.48 8.34 8.12.32.07.77.21.88.49.1.25.06.64.03.89l-.14.85c-.04.25-.2.98.86.53s5.72-3.37 7.8-5.77C21.18 13.66 22 12.02 22 10.23 22 5.69 17.52 2 12 2Z"/></svg>加直誠好友</a>
-        <a class="btn btn-line" href="https://line.me/ti/p/EHxbcg5FJ4" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 5.69 2 10.23c0 4.07 3.55 7.48 8.34 8.12.32.07.77.21.88.49.1.25.06.64.03.89l-.14.85c-.04.25-.2.98.86.53s5.72-3.37 7.8-5.77C21.18 13.66 22 12.02 22 10.23 22 5.69 17.52 2 12 2Z"/></svg>加個人好友</a>
+        <a class="btn btn-line" href="#" onclick="shareCard(event)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>分享名片</a>
       </div>
 
       <!-- Detail rows -->
@@ -237,6 +237,15 @@
   </div>
 
 <script>
+function shareCard(e){
+  e.preventDefault();
+  var url="https://yachuot.github.io/namecard/", title="李雅筑｜直誠企業管理顧問";
+  try{ if(navigator.share){ navigator.share({title:title, text:title, url:url}); return false; } }catch(err){}
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(url).then(function(){ alert("名片連結已複製，可貼給朋友！\n"+url); }).catch(function(){ window.prompt("複製此連結分享給朋友：", url); });
+  } else { window.prompt("複製此連結分享給朋友：", url); }
+  return false;
+}
 function saveVCard(){
   var v = [
     "BEGIN:VCARD",
