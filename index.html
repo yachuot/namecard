@@ -142,6 +142,9 @@
   .btn-full{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;margin-top:6px;padding:15px;border-radius:13px;background:var(--orange);color:#fff;font-weight:800;font-size:15px;text-decoration:none;box-shadow:0 6px 16px rgba(195,81,44,.3);transition:transform .12s}
   .btn-full:active{transform:scale(.97)}
   .btn-full svg{width:20px;height:20px}
+  .sharebtn{display:flex;align-items:center;justify-content:center;gap:9px;width:100%;margin-top:10px;padding:15px;background:#fff;color:var(--orange-d);border:2px solid var(--orange);border-radius:14px;font-size:15px;font-weight:700;font-family:inherit;cursor:pointer;transition:transform .12s}
+  .sharebtn:active{transform:scale(.97)}
+  .sharebtn svg{width:20px;height:20px}
 </style>
 </head>
 <body>
@@ -172,7 +175,7 @@
       </a>
       <div class="cta">
         <a class="btn btn-call" href="https://lin.ee/w2DLxXG" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 5.69 2 10.23c0 4.07 3.55 7.48 8.34 8.12.32.07.77.21.88.49.1.25.06.64.03.89l-.14.85c-.04.25-.2.98.86.53s5.72-3.37 7.8-5.77C21.18 13.66 22 12.02 22 10.23 22 5.69 17.52 2 12 2Z"/></svg>加直誠好友</a>
-        <a class="btn btn-line" href="#" onclick="shareCard(event)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>分享名片</a>
+        <a class="btn btn-line" href="https://line.me/ti/p/EHxbcg5FJ4" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 5.69 2 10.23c0 4.07 3.55 7.48 8.34 8.12.32.07.77.21.88.49.1.25.06.64.03.89l-.14.85c-.04.25-.2.98.86.53s5.72-3.37 7.8-5.77C21.18 13.66 22 12.02 22 10.23 22 5.69 17.52 2 12 2Z"/></svg>加雅筑好友</a>
       </div>
 
       <!-- Detail rows -->
@@ -224,6 +227,11 @@
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="3" x2="12" y2="21"/><path d="m5 8 7 4 7-4"/><path d="m5 13 7 4 7-4"/></svg>
         </a>
       </div>
+
+      <button class="sharebtn" onclick="shareCard(event)">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+        分享名片
+      </button>
 
       <button class="savebtn" onclick="saveVCard()">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
